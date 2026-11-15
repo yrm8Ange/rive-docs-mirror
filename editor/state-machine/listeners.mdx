@@ -114,7 +114,7 @@ The **Focus Target** action moves focus to a specific element, and **Focus Trave
 
 ### Keyboard
 
-To react to keys, add a **Keyboard** listener and choose **On Key Down** or **On Key Up**. Keys go to the element that has focus.
+To react to keys, add a **Keyboard** listener and choose **On Key Down**, **On Key Repeat**, or **On Key Up**. Keys go to the element that has focus.
 
 To try keyboard input in the editor, press **Option+Space** to play with keyboard capture on, or click **Toggle Keyboard Capture** in the playback header. This lets keys reach your file instead of triggering editor shortcuts.
 
@@ -138,32 +138,19 @@ The **Semantic** section of the Inspector gives an element a role, such as butto
 
 Use **Semantic Tap**, **Semantic Increase**, and **Semantic Decrease** listeners to respond to screen reader actions. See [Semantics](/editor/accessibility/semantics#actions) for details on configuring semantic actions.
 
+## Phase
+
+**Phase** controls when a listener runs compared to the elements inside its target.
+
+- **Normal:** The listener runs in the usual order, after the elements inside its target have had a chance to handle the input.
+- **Capture:** The listener runs before anything inside its target, including a component's own listeners and built-in behavior like typing in a [Text Input](/editor/text/text-input).
+
+A capture listener for a specific key and modifiers takes that key, so nothing inside the target receives it. A capture listener for a pointer press takes the whole press, until the pointer is released.
+
+Use **Capture** to override keys or clicks on a component you can't edit.
+
 ## Listener actions
 
-A listener action runs when a listener is triggered.
-
-To add a listener action, click the **+** icon in the panel below the **State Machine Graph**.
+When a listener fires, it runs its [actions](/editor/state-machine/actions), such as setting a view model property, moving an object to the pointer, or reporting an event. To add one, select the listener and click **+** in the panel below the graph. You can add as many actions as you need.
 
 <VideoEmbed src="https://static.rive.app/video/docs/add-action-to-listener.mp4" />
-
-| Action                      | Description                                           |
-| --------------------------- | ----------------------------------------------------- |
-| **View Model Change**           | Sets the value of a view model property. See [Data Binding](/editor/data-binding/overview). |
-| **Input Change** (deprecated)   | Sets the value of a state machine [input](/editor/state-machine/inputs). |
-| [Align Target](#align-target)   | Positions an object so it follows the pointer.        |
-| **Focus Target**                | Moves focus to a specific element.                    |
-| **Focus Traversal**             | Steps through the focus order.                        |
-| **Report Event**                | Fires a [Rive event](/editor/events/overview).        |
-| **Scripted Action**             | Runs a [listener action script](/scripting/protocols/listener-action-scripts). |
-
-<Tip>
-  You can add multiple actions to a single listener, and you can data bind values in listener actions.
-</Tip>
-
-### Align Target
-
-The **Align Target** action positions an object so it follows the pointer when the listener is triggered within the listener area.
-
-Use the **Target Picker** to select the object you want to align.
-
-Enable **Preserve Offset** to maintain the original distance between the object and the pointer when the action is triggered. When **Preserve Offset** is disabled, the object aligns directly to the pointer.
