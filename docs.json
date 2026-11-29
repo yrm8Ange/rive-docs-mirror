@@ -32,7 +32,7 @@
     "versionWeb": "2.40.1",
     "versionReact": "4.33.0",
     "versionApple": "6.24.0",
-    "versionAndroid": "11.9.2",
+    "versionAndroid": "11.17.0",
     "versionReactNative": "0.5.5",
     "versionFlutter": "0.14.11",
     "versionDevFlutter": "0.15.0-dev.4",
@@ -95,6 +95,7 @@
                 "pages": [
                   "editor/fundamentals/artboards",
                   "editor/fundamentals/components",
+                  "editor/fundamentals/bitmap-cache",
                   {
                     "group": "Hierarchy",
                     "pages": [
@@ -121,7 +122,8 @@
                       "editor/fundamentals/vector-feathering",
                       "editor/manipulating-shapes/trim-path",
                       "editor/manipulating-shapes/effect-groups",
-                      "editor/manipulating-shapes/clipping"
+                      "editor/manipulating-shapes/clipping",
+                      "editor/manipulating-shapes/masks"
                     ]
                   },
                   "editor/fundamentals/align-and-distribute",
@@ -169,6 +171,7 @@
                   "editor/animate-mode/animate-mode-overview",
                   "editor/animate-mode/timeline",
                   "editor/animate-mode/keys",
+                  "editor/animate-mode/motion-paths",
                   "editor/animate-mode/interpolation-easing",
                   "editor/animate-mode/graph-editor",
                   "editor/animate-mode/speed-graph"
@@ -234,6 +237,7 @@
                       "editor/data-binding/enums",
                       "editor/data-binding/lists",
                       "editor/data-binding/converters",
+                      "editor/data-binding/string-template",
                       "editor/data-binding/stateful-components",
                       "editor/data-binding/property-groups",
                       "editor/data-binding/migration-guide"
@@ -296,6 +300,7 @@
                   "scripting/protocols/converter-scripts",
                   "scripting/protocols/path-effect-scripts",
                   "scripting/protocols/transition-condition-scripts",
+                  "scripting/protocols/transition-scripts",
                   "scripting/protocols/listener-action-scripts",
                   "scripting/wgsl-shaders",
                   "scripting/protocols/util-scripts",
@@ -303,6 +308,7 @@
                 ]
               },
               "scripting/script-inputs",
+              "scripting/custom-properties",
               "scripting/data-binding",
               "scripting/pointer-events",
               {
@@ -333,6 +339,7 @@
                 "pages": [
                   "scripting/api-reference/artboards/animation",
                   "scripting/api-reference/artboards/artboard",
+                  "scripting/api-reference/artboards/artboard-view",
                   "scripting/api-reference/artboards/drawable",
                   "scripting/api-reference/artboards/drawable-property",
                   "scripting/api-reference/artboards/drawable-property-kind",
@@ -759,6 +766,7 @@
                   "runtimes/apple/loading-assets",
                   "runtimes/apple/fonts",
                   "runtimes/apple/caching-a-rive-file",
+                  "runtimes/apple/deferred-file-loading",
                   "runtimes/apple/semantics",
                   "runtimes/apple/focus",
                   "runtimes/apple/playing-audio",
@@ -780,6 +788,7 @@
                 "group": "Android",
                 "pages": [
                   "runtimes/android/android",
+                  "runtimes/android/gpu-canvas",
                   "runtimes/android/artboards",
                   "runtimes/android/layouts",
                   "runtimes/android/state-machines",
